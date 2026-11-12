@@ -1,21 +1,141 @@
+html {
+  margin: 0;
+  padding: 0;
+}
 
-        figure {
-         border:2px solid rgb(9, 99, 96);
-         width: 150px;
-        }
-        img{
-         width:100%;
-        }
-        figcaption {
-            display:none;
-        }
-        .sectionheader {
-            border:2px solid rgb(2, 92, 75);
-            color: rgb(139, 255, 255);
-            background-color: rgb(16, 140, 144);
-        }
-        nav li {
-            background-color: rgb(42, 151, 165);
-        }
-        
+body {
+  padding: 0;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e4fdff;
+  color: #333333;
+}
 
+#fond {
+  margin: 0;
+  padding: 20px;
+  background-image: url("../Images/Abstract-yellow-and-blue-blurred-background.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+figure.photoprofil {
+  display: flex;
+  justify-self: center;
+  border: 4px solid rgb(9, 99, 96);
+  border-radius: 30%;
+  width: 150px;
+  overflow: hidden;
+  grid-area: photo;
+  margin: 10px;
+}
+.photoprofil img {
+  width: 100%;
+  padding: 0%;
+  margin: 0%;
+}
+
+.photoprofil figcaption {
+  display: none;
+  width: 0;
+  height: 0;
+  padding: 0%;
+  margin: 0;
+}
+
+.sectionheader {
+  display: grid;
+  grid-template-areas: "h1 photo" "menu menu";
+  width: 20vw;
+
+  text-align: center;
+  border: 5px solid rgb(160, 77, 13);
+
+  color: rgb(86, 41, 6);
+  background-color: rgb(230, 189, 94);
+  margin-top: 50px;
+  margin-bottom: 70px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 15px;
+}
+.sectionheader h1 {
+  grid-area: h1;
+  align-self: center;
+}
+
+.sectionheader nav {
+  grid-area: menu;
+  background-color: rgb(42, 151, 165);
+  border-top: 5px solid rgb(2, 92, 75);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.sectionheader nav ul {
+  display: inline-flex;
+
+  gap: 30px;
+}
+header nav li {
+  list-style: none;
+  font-size: large;
+}
+
+#contactetreseaux {
+  color: rgb(113, 57, 15);
+  background-color: rgb(230, 189, 94);
+  padding: 15px;
+  margin-top: 20px;
+  border: 3px solid rgb(160, 77, 13);
+  border-radius: 15px;
+}
+#contactetreseaux h3 {
+  color: rgb(30, 15, 113);
+}
+
+#transportation {
+  text-align: center;
+  border: 5px solid rgb(42, 151, 165);
+  padding-bottom: 80px;
+  padding-top: 40px;
+  color: rgb(15, 79, 79);
+  background-color: rgb(76, 222, 227);
+  margin-top: 20px;
+  margin-bottom: 80px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 70vw;
+}
+#transportation nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 20px;
+  justify-content: center;
+  padding: 0;
+}
+#transportation li {
+  border: 2px solid rgb(15, 79, 79);
+  padding: 20px;
+  background-color: rgb(139, 255, 255);
+  font-size: large;
+  border-radius: 10px;
+  flex-basis: 13rem;
+}
+#transportation h2 {
+  margin-bottom: 60px;
+}
+#profil {
+  color: rgb(113, 57, 15);
+  background-color: rgb(230, 189, 94);
+  padding: 25px;
+}
+
+footer {
+  background-color: rgb(16, 140, 144);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  border-top: 5px solid rgb(2, 92, 75);
+}
