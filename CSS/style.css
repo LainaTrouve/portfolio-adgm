@@ -7,14 +7,38 @@ body {
   padding: 0;
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #e4fdff;
+  background-color: rgb(233, 224, 203);
   color: #333333;
+}
+
+#headerfixe li {
+  border: 3px solid rgb(24, 58, 58);
+  padding-left: 60px;
+  padding-right: 60px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: rgb(119, 157, 159);
+}
+#headerfixe ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+#headerfixe {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: rgb(69, 88, 91);
 }
 
 #fond {
   margin: 0;
   padding: 20px;
-  background-image: url("../Images/Abstract-yellow-and-blue-blurred-background.jpeg");
+  background-image: url("https://i.etsystatic.com/61747419/r/il/86d1ce/7226429282/il_fullxfull.7226429282_qx8t.jpg");
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -46,14 +70,14 @@ figure.photoprofil {
 .sectionheader {
   display: grid;
   grid-template-areas: "h1 photo" "menu menu";
-  width: 20vw;
+  width: 400px;
 
   text-align: center;
   border: 5px solid rgb(160, 77, 13);
 
   color: rgb(86, 41, 6);
   background-color: rgb(230, 189, 94);
-  margin-top: 50px;
+  margin-top: 100px;
   margin-bottom: 70px;
   margin-left: auto;
   margin-right: auto;
@@ -66,14 +90,14 @@ figure.photoprofil {
 
 .sectionheader nav {
   grid-area: menu;
-  background-color: rgb(42, 151, 165);
-  border-top: 5px solid rgb(2, 92, 75);
+  background-color: rgb(228, 210, 169);
+  border-top: 5px solid rgb(160, 77, 13);
   border-bottom-left-radius: 10px;
   border-bottom-right-radius: 10px;
 }
 .sectionheader nav ul {
   display: inline-flex;
-
+  list-style: none;
   gap: 30px;
 }
 header nav li {
@@ -138,4 +162,19 @@ footer {
   padding: 15px;
   margin-top: 20px;
   border-top: 5px solid rgb(2, 92, 75);
+}
+
+@media (max-width: 600px) {
+  #headerfixe li {
+    border: 3px solid rgb(15, 79, 79);
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  #headerfixe ul {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+  }
 }
